@@ -8,7 +8,7 @@
     <link rel="icon" type="image/png" sizes="192x192" href="https://worobi.com/favicon-192x192.png">
     <link rel="apple-touch-icon" href="https://worobi.com/apple-touch-icon.png">
     <title>Brandon Worobi</title>
-    <meta name="description" content="Brandon Worobi — personal page, resume, and portfolio.">
+    <meta name="description" content="Brandon Worobi — operations, technology, digital communications, and healthcare operations portfolio in Port Huron, Michigan.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
     <style>
@@ -80,6 +80,8 @@
             font-size: 1.05rem; color: var(--text-muted);
             margin-bottom: 36px; font-style: italic;
         }
+        .hero-title { font-size: 1.15rem; font-style: normal; font-weight: 700; color: var(--text); margin-bottom: 12px; }
+        .hero-summary { color: var(--text-mid); max-width: 44rem; margin-bottom: 28px; font-size: 1rem; }
         .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
 
         .btn {
@@ -176,6 +178,9 @@
             font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em;
             color: var(--accent); margin-bottom: 10px;
         }
+        .bio-placeholder { font-style: normal; color: var(--text-mid); border-style: solid; }
+        .bio-placeholder p + p { margin-top: 14px; }
+        .bio-links a { color: var(--accent-dark); font-weight: 600; }
         .details { display: flex; flex-direction: column; gap: 20px; }
         .detail { display: flex; flex-direction: column; gap: 3px; }
         .detail-label { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--text-muted); }
@@ -201,7 +206,7 @@
 
         /* Skills */
         .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 28px; }
-        .skill-group h4 { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--text-muted); margin-bottom: 14px; }
+        .skill-group h3 { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--text-muted); margin-bottom: 14px; }
         .tags { display: flex; flex-wrap: wrap; gap: 8px; }
         .tag { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 5px 12px; font-size: 0.8rem; color: var(--text-mid); font-weight: 500; }
 
@@ -314,6 +319,19 @@
             letter-spacing: 0.05em; text-transform: uppercase;
             overflow: hidden; position: relative;
         }
+        .case-summary {
+            width: 100%; aspect-ratio: 16/9; border-radius: 10px;
+            background: var(--accent-light); border: 1px solid #ddd6fe;
+            display: flex; flex-direction: column; justify-content: center;
+            align-items: flex-start; gap: 8px; padding: clamp(18px, 4vw, 32px);
+            color: var(--text-mid); font-size: .9rem; line-height: 1.5;
+        }
+        .case-summary-title { color: var(--accent-dark); font-size: clamp(1.5rem, 3vw, 2.15rem); font-weight: 800; line-height: 1.15; }
+        .case-summary-metric { color: var(--accent-dark); font-size: clamp(2.5rem, 5vw, 3.6rem); font-weight: 800; line-height: 1; }
+        .project-type { color: var(--text-mid); font-size: .78rem; font-weight: 600; margin-top: 4px; }
+        .project-desc p + p { margin-top: 10px; }
+        .project-desc strong { color: var(--text-mid); }
+        .project-links { flex-wrap: wrap; }
         .project-screenshot img {
             position: absolute; inset: 0;
             width: 100%; height: 100%;
@@ -449,6 +467,12 @@
             color: var(--text-muted); font-size: 0.875rem; line-height: 1.7; font-style: italic;
         }
         .blog-empty strong { display: block; font-style: normal; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 8px; }
+        #portfolio, #contact { scroll-margin-top: 90px; }
+        a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid var(--accent-dark); outline-offset: 4px; }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after { transition: none !important; animation: none !important; }
+        }
     </style>
 </head>
 <body>
@@ -468,13 +492,13 @@
         <div>
             <a class="hero-badge" href="https://worobi.com">Worobi Family</a>
             <h1>Brandon<br>Worobi</h1>
-            <p class="hero-title">— "From Chaos to Clarity—One System at a Time." —</p>
+            <p class="hero-title">Operations, Technology &amp; Digital Communications</p>
+            <p class="hero-summary">I help organizations bring clarity to complex operations, build useful digital systems, and communicate more effectively with the people they serve.</p>
             <div class="hero-actions">
-                <a class="btn btn-primary" href="Brandon_Worobi_Resume.docx" download>⬇ Resume</a>
+                <a class="btn btn-primary" href="#contact">Request current résumé</a>
+                <a class="btn btn-outline" href="#portfolio">Explore projects</a>
                 <a class="btn btn-outline" href="https://www.linkedin.com/in/worobi/" target="_blank" rel="noopener">LinkedIn</a>
                 <a class="btn btn-outline" href="https://github.com/worobi" target="_blank" rel="noopener">GitHub</a>
-                <a class="btn btn-outline" href="https://substack.com/@revnibbles" target="_blank" rel="noopener">Substack</a>
-                <a class="btn btn-outline" href="https://notary.worobi.com">📋 Notary</a>
             </div>
         </div>
         <div class="photo-wrap">
@@ -510,20 +534,10 @@
             <div class="section-head"><span class="section-num">01</span><h2 class="section-title">About</h2></div>
             <div class="about-grid">
                 <div class="bio-placeholder">
-                    <strong>Brandon Worobi</strong>
-                     is a Michigan-based operations and technology specialist focused on helping organizations cut through noise and build systems that actually work. As the founder of Scout Consultatory, he works with small to mid-sized businesses to streamline operations, modernize infrastructure, and implement practical, no-fluff solutions across IT, workflows, and project management.
-<br>
-With a background that spans military service as a U.S. Army Cavalry Scout, law enforcement, supply chain operations, and IT leadership, Brandon brings a structured, mission-driven approach to every project. He has led large-scale operational improvements, managed multimillion-dollar hardware initiatives, and built systems that improve efficiency, accountability, and long-term scalability.
-<br>
-Often described as a “jack of all trades” with a “trash panda” mindset, Brandon has built his career on figuring things out, making use of what’s available, and turning overlooked problems into working solutions. His work sits at the intersection of technology and human behavior—shaped in part by his own experience with ADHD and ASD.
-<br>
-He is the author of a book on navigating ADHD in real-world environments—part practical guide, part lived experience—available on Amazon (yes, an actual product drop this time).
-<br>
-Outside of work, Brandon is a dedicated family man who values time at home just as much as time building systems. Living near the water in Michigan, he enjoys the slower moments—especially watching freighters pass by—something that reflects his mindset: steady, deliberate, and always moving forward.
-<br>
-He has also been volunteering with Team Rubicon since 2013, supporting disaster response efforts across Texas and Michigan, continuing a long-standing commitment to service beyond the uniform.
-<br>
-At the end of the day, Brandon isn’t interested in perfect systems—he builds ones that hold up in the real world. When things get messy, he leans in, brings structure to the chaos, and gets it working.
+                    <p>I'm Brandon Worobi, a Port Huron-based operations and technology professional with experience in healthcare, contract governance, team leadership, and digital communications. My work spans clinical operations, reporting, websites, brand development, content publishing, and practical automation.</p>
+                    <p>Through Scout Field Technologies, I build field-service workflows and technology solutions that make complex work easier to coordinate. As a co-host and content creator with High Functioning Chaos, I develop audience-centered content about parenting and neurodiversity. Across both, I focus on clear communication, accountability, and useful solutions that hold up in the real world.</p>
+                    <p>My background includes U.S. Army leadership, logistics, education IT, and healthcare operations. I've also volunteered with Team Rubicon since 2013, supporting disaster response efforts in Texas and Michigan.</p>
+                    <p class="bio-links"><a href="https://substack.com/@revnibbles" target="_blank" rel="noopener">Writing on Substack</a> &middot; <a href="https://notary.worobi.com">Worobi Notary</a></p>
                 </div>
                 <div class="details">
                     <div class="detail">
@@ -540,7 +554,7 @@ At the end of the day, Brandon isn’t interested in perfect systems—he builds
                     </div>
                     <div class="detail">
                         <span class="detail-label">Focus Areas</span>
-                        <span class="detail-value">Systems &amp; Process Optimization · Technology &amp; Practical Innovation · Neurodiversity &amp; Behavioral Insight · Community Service &amp; Disaster Response</span>
+                        <span class="detail-value">Digital Communications · Operations &amp; Process Improvement · Technology &amp; Automation · Healthcare &amp; Compliance · Community Service</span>
                     </div>
                     <div class="detail">
                         <span class="detail-label">Volunteer</span>
@@ -582,11 +596,11 @@ At the end of the day, Brandon isn’t interested in perfect systems—he builds
                     </div>
 
                     <div class="timeline-entry">
-                        <span class="entry-date">In Progress<br>2028</span>
+                        <span class="entry-date">Transfer program<br>Fall 2027</span>
                         <div>
                             <p class="entry-role">B.S. Project Management</p>
                             <p class="entry-org">Walsh College</p>
-                            <p class="entry-desc">Project leadership, business operations, and systems-focused management.</p>
+                            <p class="entry-desc">Enrolled in the transfer program for a Fall 2027 start. Focus: project leadership, business operations, and systems-focused management.</p>
                         </div>
                     </div>
 
@@ -615,7 +629,7 @@ At the end of the day, Brandon isn’t interested in perfect systems—he builds
                         <div class="split-col-title">Certifications</div>
                         <div class="tags" style="margin-top: 4px;">
                             <span class="tag">Six Sigma Yellow Belt</span>
-                            <span class="tag">CompTIA A+</span>
+                            <span class="tag">CompTIA A+ (previously earned)</span>
                             <span class="tag">Full Stack Coding</span>
                             <span class="tag">IS-100 &amp; IS-700</span>
                             <span class="tag">CPI</span>
@@ -630,7 +644,19 @@ At the end of the day, Brandon isn’t interested in perfect systems—he builds
                     <div class="split-col-title">Skills</div>
                     <div class="skills-grid" style="grid-template-columns: 1fr 1fr;">
                         <div class="skill-group">
-                            <h4>Operations &amp; Compliance</h4>
+                            <h3>Digital Communications</h3>
+                            <div class="tags">
+                                <span class="tag">Brand Messaging</span>
+                                <span class="tag">Content Planning</span>
+                                <span class="tag">Copywriting</span>
+                                <span class="tag">Website Management</span>
+                                <span class="tag">Ghost CMS</span>
+                                <span class="tag">Social Media Content</span>
+                                <span class="tag">Stakeholder Communication</span>
+                            </div>
+                        </div>
+                        <div class="skill-group">
+                            <h3>Operations &amp; Compliance</h3>
                             <div class="tags">
                                 <span class="tag">Contract Governance</span>
                                 <span class="tag">SOP Development</span>
@@ -641,7 +667,7 @@ At the end of the day, Brandon isn’t interested in perfect systems—he builds
                             </div>
                         </div>
                         <div class="skill-group">
-                            <h4>Technology</h4>
+                            <h3>Technology</h3>
                             <div class="tags">
                                 <span class="tag">SharePoint</span>
                                 <span class="tag">Power BI</span>
@@ -653,7 +679,7 @@ At the end of the day, Brandon isn’t interested in perfect systems—he builds
                             </div>
                         </div>
                         <div class="skill-group">
-                            <h4>Data &amp; Automation</h4>
+                            <h3>Data &amp; Automation</h3>
                             <div class="tags">
                                 <span class="tag">Data Reporting</span>
                                 <span class="tag">Dashboard Design</span>
@@ -663,7 +689,7 @@ At the end of the day, Brandon isn’t interested in perfect systems—he builds
                             </div>
                         </div>
                         <div class="skill-group">
-                            <h4>Leadership</h4>
+                            <h3>Leadership</h3>
                             <div class="tags">
                                 <span class="tag">Operations Management</span>
                                 <span class="tag">Team Scaling</span>
@@ -679,115 +705,112 @@ At the end of the day, Brandon isn’t interested in perfect systems—he builds
         </section>
 
         <!-- 03 Portfolio -->
-        <section class="section">
+        <section class="section" id="portfolio">
             <div class="section-head"><span class="section-num">03</span><h2 class="section-title">Portfolio</h2></div>
 
             <div class="projects-grid">
-
-                <!-- Scout Consultatory -->
-                <div class="project-card">
-                    <div class="project-screenshot">
-                        <img src="scout-screenshot.png" alt="Scout Consultatory">
-                    </div>
+                <article class="project-card">
+                    <div class="project-screenshot"><img src="hfc-screenshot.png" alt="High Functioning Chaos website portfolio example" loading="lazy"></div>
                     <div class="project-header">
                         <div>
-                            <div class="project-icon">🔭</div>
-                            <div class="project-name">Scout Consultatory</div>
+                            <h3 class="project-name">High Functioning Chaos</h3>
+                            <p class="project-type">Editorial &amp; digital communications</p>
                         </div>
-                        <span class="project-status status-active">Active</span>
                     </div>
-                    <p class="project-desc">
-                        Operations and technology consulting for small to mid-sized businesses. Scout Consultatory cuts through the noise — streamlining workflows, modernizing infrastructure, and building practical systems that hold up in the real world.
-                    </p>
+                    <div class="project-desc">
+                        <p><strong>Challenge:</strong> Create relatable, audience-centered content about parenting and neurodiversity.</p>
+                        <p><strong>Contribution:</strong> Develop editorial topics, blog articles, social captions, branded graphics, and a Ghost publishing workflow.</p>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">Editorial planning</span>
+                        <span class="tech-tag">Brand messaging</span>
+                        <span class="tech-tag">Ghost CMS</span>
+                        <span class="tech-tag">Social content</span>
+                    </div>
+                    <div class="project-links"><a class="proj-link" href="https://highfunctioningchaos.living" target="_blank" rel="noopener">Visit High Functioning Chaos ↗</a></div>
+                </article>
+
+                <article class="project-card">
+                    <div class="case-summary"><span class="case-summary-title">Scout FieldOps</span><span>Field service coordination, documentation &amp; reporting</span></div>
+                    <div class="project-header">
+                        <div>
+                            <h3 class="project-name">Scout Field Technologies</h3>
+                            <p class="project-type">Brand, website &amp; field operations</p>
+                        </div>
+                    </div>
+                    <div class="project-desc">
+                        <p><strong>Challenge:</strong> Make technical field services and operational processes clear to clients and contractors.</p>
+                        <p><strong>Contribution:</strong> Develop service messaging, brand identity, website content, client-ready materials, and FieldOps workflows for assignment coordination and readiness reporting.</p>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">Brand development</span>
+                        <span class="tech-tag">Web content</span>
+                        <span class="tech-tag">Client communication</span>
+                        <span class="tech-tag">Workflow systems</span>
+                    </div>
+                    <div class="project-links"><a class="proj-link" href="https://scoutfieldtech.com/" target="_blank" rel="noopener">Visit Scout Field Technologies ↗</a></div>
+                </article>
+
+                <article class="project-card">
+                    <div class="case-summary"><span class="case-summary-metric">80+</span><span>Vendor and provider agreements standardized</span></div>
+                    <div class="project-header">
+                        <div>
+                            <h3 class="project-name">Healthcare contract governance</h3>
+                            <p class="project-type">Internal communications &amp; reporting</p>
+                        </div>
+                    </div>
+                    <div class="project-desc">
+                        <p><strong>Challenge:</strong> Improve visibility into agreements, renewals, and compliance documentation.</p>
+                        <p><strong>Contribution:</strong> Standardized contract records, implemented CLX and SharePoint governance, developed Power BI reports, and wrote SOPs for contract review and vendor onboarding.</p>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">SharePoint</span>
+                        <span class="tech-tag">Power BI</span>
+                        <span class="tech-tag">Contract governance</span>
+                        <span class="tech-tag">SOP development</span>
+                    </div>
+                    
+                </article>
+
+                <article class="project-card">
+                    <div class="project-screenshot"><img src="mm-screenshot.png" alt="Moni's Munchies website portfolio example" loading="lazy"></div>
+                    <div class="project-header">
+                        <div>
+                            <h3 class="project-name">Moni's Munchies</h3>
+                            <p class="project-type">Small business web presence</p>
+                        </div>
+                    </div>
+                    <div class="project-desc">
+                        <p><strong>Challenge:</strong> Present a home bakery's custom orders and seasonal offerings in a clear, approachable digital presence.</p>
+                        <p><strong>Contribution:</strong> Built a website to showcase products and provide a foundation for business-facing digital communication.</p>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">Web design</span>
+                        <span class="tech-tag">Digital presentation</span>
+                        <span class="tech-tag">E-commerce</span>
+                    </div>
+                    <div class="project-links"><a class="proj-link" href="https://monismunchies.com" target="_blank" rel="noopener">Visit Moni's Munchies ↗</a></div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-screenshot"><img src="worobi-screenshot.png" alt="Worobi family website portfolio example" loading="lazy"></div>
+                    <div class="project-header">
+                        <div>
+                            <h3 class="project-name">Worobi.com</h3>
+                            <p class="project-type">Personal web project</p>
+                        </div>
+                    </div>
+                    <div class="project-desc">
+                        <p><strong>Challenge:</strong> Keep family pages and a shared history organized in one place.</p>
+                        <p><strong>Contribution:</strong> Built and self-hosted a multi-page family hub with custom navigation and design.</p>
+                    </div>
                     <div class="project-tech">
                         <span class="tech-tag">HTML / CSS</span>
                         <span class="tech-tag">JavaScript</span>
-                        <span class="tech-tag">Web Design</span>
-                        <span class="tech-tag">Hosting</span>
+                        <span class="tech-tag">Self-hosting</span>
                     </div>
-                    <div class="project-links">
-                        <a class="proj-link" href="https://scoutconsultatory.com" target="_blank" rel="noopener">↗ scoutconsultatory.com</a>
-                    </div>
-                </div>
-
-                <!-- Moni's Munchies -->
-                <div class="project-card">
-                    <div class="project-screenshot">
-                        <img src="mm-screenshot.png" alt="Moni's Munchies">
-                    </div>
-                    <div class="project-header">
-                        <div>
-                            <div class="project-icon">🧁</div>
-                            <div class="project-name">Moni's Munchies</div>
-                        </div>
-                        <span class="project-status status-active">Active</span>
-                    </div>
-                    <p class="project-desc">
-                        Monica's home bakery — built and run from scratch. The site showcases custom orders, seasonal offerings, and the craft behind every batch. A small business with a big heart, powered by family.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">HTML / CSS</span>
-                        <span class="tech-tag">JavaScript</span>
-                        <span class="tech-tag">E-Commerce</span>
-                        <span class="tech-tag">Web Design</span>
-                    </div>
-                    <div class="project-links">
-                        <a class="proj-link" href="https://monismunchies.com" target="_blank" rel="noopener">↗ monismunchies.com</a>
-                    </div>
-                </div>
-
-                <!-- High Functioning Chaos -->
-                <div class="project-card">
-                    <div class="project-screenshot">
-                        <img src="hfc-screenshot.png" alt="High Functioning Chaos">
-                    </div>
-                    <div class="project-header">
-                        <div>
-                            <div class="project-icon">🎙️</div>
-                            <div class="project-name">High Functioning Chaos</div>
-                        </div>
-                        <span class="project-status status-active">Active</span>
-                    </div>
-                    <p class="project-desc">
-                        A blog and podcast co-created with wife Monica and daughter Nevaeh — honest, unfiltered conversations about navigating life, neurodiversity, and everything in between. Chaos, when it's functioning, is worth sharing.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">HTML / CSS</span>
-                        <span class="tech-tag">JavaScript</span>
-                        <span class="tech-tag">Podcast Hosting</span>
-                        <span class="tech-tag">Blog / CMS</span>
-                    </div>
-                    <div class="project-links">
-                        <a class="proj-link" href="https://highfunctioningchaos.living" target="_blank" rel="noopener">↗ highfunctioningchaos.living</a>
-                    </div>
-                </div>
-
-                <!-- Worobi Family Site -->
-                <div class="project-card">
-                    <div class="project-screenshot">
-                        <img src="worobi-screenshot.png" alt="Worobi Family Site">
-                    </div>
-                    <div class="project-header">
-                        <div>
-                            <div class="project-icon">🏡</div>
-                            <div class="project-name">Worobi.com — Family Site</div>
-                        </div>
-                        <span class="project-status status-active">Active</span>
-                    </div>
-                    <p class="project-desc">
-                        A family hub built from scratch — individual pages for each family member, a shared history archive, and a place to keep the things that matter. One domain, many stories.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">HTML / CSS</span>
-                        <span class="tech-tag">JavaScript</span>
-                        <span class="tech-tag">Custom Design</span>
-                        <span class="tech-tag">Self-Hosted</span>
-                    </div>
-                    <div class="project-links">
-                        <a class="proj-link" href="https://worobi.com" target="_blank" rel="noopener">↗ worobi.com</a>
-                    </div>
-                </div>
-
+                    <div class="project-links"><a class="proj-link" href="https://worobi.com" target="_blank" rel="noopener">Visit Worobi.com ↗</a></div>
+                </article>
             </div><!-- /projects-grid -->
 
             <!-- GitHub Stats -->
@@ -810,9 +833,9 @@ At the end of the day, Brandon isn’t interested in perfect systems—he builds
                         <span class="github-metric-detail" id="github-languages-detail">CSS, JavaScript, dashboards, and static web projects.</span>
                     </div>
                     <div class="github-metric">
-                        <span class="github-metric-value" id="github-focus">4</span>
-                        <span class="github-metric-label">Featured Builds</span>
-                        <span class="github-metric-detail">Worobi, Scout, HFC, and Moni's Munchies.</span>
+                        <span class="github-metric-value" id="github-focus">5</span>
+                        <span class="github-metric-label">Portfolio Projects</span>
+                        <span class="github-metric-detail">Digital communications, technology, healthcare governance, and web design.</span>
                     </div>
                 </div>
                 <a class="github-profile-link" href="https://github.com/worobi" target="_blank" rel="noopener">View GitHub profile ↗</a>
@@ -875,11 +898,11 @@ At the end of the day, Brandon isn’t interested in perfect systems—he builds
 
         </section>
 
-        <!-- 05 Contact -->
-        <section class="section">
+        <!-- 04 Contact -->
+        <section class="section" id="contact">
             <div class="section-head"><span class="section-num">04</span><h2 class="section-title">Contact</h2></div>
             <div class="contact-wrap">
-                <p class="contact-intro">Want to get in touch? Fill out the form and I'll get back to you.</p>
+                <p class="contact-intro">For professional opportunities or a current résumé, send me a message using the form below.</p>
                 <!-- Formspree endpoint is configured for brandon.worobi.com. -->
                 <form class="contact-form" action="https://formspree.io/f/xpqkezjr" method="POST">
                     <div class="form-row">
